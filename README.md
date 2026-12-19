@@ -25,9 +25,9 @@ This project analyzes 9,994 retail grocery orders across Tamil Nadu (2015–2018
 - **Avg Discount %** = `=AVERAGE(Raw_Data!I2:I9995)` → **22.7%** (22.68%)
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
-*(A full-page PDF export is also available at [`screenshots/dashboard.pdf`](screenshots/dashboard.pdf).)*
+*(A full-page PDF export is also available at [`dashboard.pdf`](dashboard.pdf).)*
 
 ## 6. Key findings
 1. **Steady multi-year growth:** Total sales reached **₹1.50 Cr** with **₹37.47 L** in profit (**25.05%** margin) across **9,994 orders**. Annual sales grew consistently every year from **₹29.76 L (2015)** to **₹49.78 L (2018)**, with strong Q4 seasonal peaks.
