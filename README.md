@@ -6,13 +6,13 @@
 This project analyzes 9,994 retail grocery orders across Tamil Nadu (2015–2018) and turns the raw transaction dataset into a clean, easy-to-read Excel management dashboard. It enables non-technical decision-makers to track overall sales growth, category and sub-category performance, discount impact, regional share, and top-performing cities at a glance.
 
 ## 2. Dataset
-- **Source file:** `data/Supermart_Grocery_Sales_Retail_Analytics_Dataset.csv` (unedited original dataset)
+- **Source file:** `Supermart_Grocery_Sales_Retail_Analytics_Dataset.csv` (unedited original dataset)
 - **Size:** 9,994 rows × 11 columns (`Order ID`, `Customer Name`, `Category`, `Sub Category`, `City`, `Order Date`, `Region`, `Sales`, `Discount`, `Profit`, `State`)
 - **Date range:** January 3, 2015 – December 30, 2018
 - **Scope:** 7 grocery categories, 23 sub-categories, 5 regions, and 24 cities within Tamil Nadu.
 
 ## 3. Data preparation
-- **Checks done:** Verified 0 missing/null values, 0 duplicate rows, and standardized the mixed `Order Date` formats into proper Excel date values inside the dashboard workbook (`Raw_Data` tab) while keeping the original CSV untouched in `data/`.
+- **Checks done:** Verified 0 missing/null values, 0 duplicate rows, and standardized the mixed `Order Date` formats into proper Excel date values inside the dashboard workbook (`Raw_Data` tab) while keeping the original CSV untouched at the repository root.
 - **Fields created:** Added two derived helper columns on `Raw_Data`: `Year` (`=YEAR(F2)`) and `Year_Month` (`=TEXT(F2,"yyyy-mm")`) to support dynamic annual and monthly aggregations.
 - **Data note on cancelled/returned orders:** This dataset records completed grocery sales only (no `Order_Status`, return, or cancellation column is present), so all 9,994 orders are included in sales and profit totals.
 
@@ -42,7 +42,7 @@ This project analyzes 9,994 retail grocery orders across Tamil Nadu (2015–2018
 3. **Test lower discount thresholds:** Pilot reducing average discounts slightly below **22.7%** on high-demand staples to measure whether profit margins expand without hurting order volume.
 
 ## 8. How to use the dashboard
-Open `dashboard/Supermart_Grocery_Dashboard.xlsx` in Microsoft Excel or WPS Office:
+Open `Supermart_Grocery_Dashboard.xlsx` in Microsoft Excel or WPS Office:
 - **`Executive Dashboard`:** Displays 6 live KPI cards, Category Performance Summary table, Category Sales & Profit bar chart, Monthly Trend line chart (2015–2018), and a short Recommendation box.
 - **`Sales & Trend`:** Annual and monthly sales/profit tables with an embedded trend line chart.
 - **`Category & Sub-Categories`:** All 7 categories and 23 sub-categories ranked by sales with a Top 10 horizontal bar chart.
